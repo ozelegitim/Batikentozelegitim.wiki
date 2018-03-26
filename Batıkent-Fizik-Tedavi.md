@@ -1,0 +1,7 @@
+Down sendromlu bazı çocuklar, fiziksel olarak konuşma yapamadıklarında veya anlamakta zorlandıklarında, güçlendirici ve alternatif iletişim isterler. Batıkent Fizik Tedavi Merkezi, iletişim için özel değerlendirmeler ve çeşitli iletişim yöntemleri ile tedavi sunmaktadır. Batıkent Fizik Tedavi Merkezi, çocuk için konuşmaya programlanmış bir bilgisayar gibi ileri teknoloji olabilir. [Fizik Tedavi](https://simayozelegitim.com/batikent-fizik-tedavi-merkezi/) Merkezi dil eğitimi aynı zamanda basit resim, işaret dili veya kayıtlı mesajları oynatan bir cihaz kullanarak düşük teknolojiye sahip olabilir.
+
+Davranışsal Destek
+Davranışsal kaygıları gidermek için bireyselleştirilmiş destek sağlamak için ebeveynler ve bakım veren kişilerle tedavi oturumlarında çalışabilecek psikologlarımız var. Bunlar çocuklar ve ergenlerde görülebilir.
+
+Eş Tedaviler
+Konuşma dili patoloğu ve mesleki terapistimiz, gerektiği gibi, hem iletişim hem de ince motor becerileri gelişimini ele almak için bir randevuda çocuğunuzla birlikte çalışacaktır. Bu randevular duyusal iletişim ihtiyaçlarını, yapılandırılmış terapi faaliyetlerine tolerans göstermek için dayanıklılık ve beslenme tedavisinde yararlı olabilir. Konuşma dili patologları ve fizik tedavi uzmanları ile birlikte tedaviler de mevcuttur.
